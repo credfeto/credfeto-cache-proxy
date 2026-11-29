@@ -14,6 +14,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Fixed
 ### Changed
 - Dependencies - Updated Serilog to 4.4.1
+- Dependencies - Updated Credfeto.Enumeration to 1.2.168.2647
 ### Deprecated
 ### Removed
 ### Deployment Changes
