@@ -103,7 +103,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 ### Changed
 - Dependencies - Updated Credfeto.Enumeration to 1.2.161.2590
 - Dependencies - Updated Serilog.Extensions.Logging to 11.0.0
-- Replaced Microsoft.Extensions.Http.Polly with Microsoft.Extensions.Http.Resilience for upstream HTTP resilience (concurrency limiter and timeout, using the same values); cache middleware now handles rate limiter and timeout rejections
+- Replaced Microsoft.Extensions.Http.Polly with Microsoft.Extensions.Http.Resilience for upstream HTTP
 
 ## [0.0.97] - 2026-11-17
 ### Changed
@@ -126,7 +126,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.94] - 2026-11-14
 ### Added
-- Added a `--self-test` switch to the server that builds the configuration and service provider and exits 0, or non-zero with a one-line reason, without binding ports or starting hosted services; the Dockerfile runs it at build time in the final image so a binary that cannot start fails the image build (#56)
+- Added a `--self-test` server switch, run in the Dockerfile so a binary that can't start fails (#56)
 ### Changed
 - Dependencies - Updated Meziantou.Analyzer to 3.0.340
 - Dependencies - Updated Philips.CodeAnalysis.MaintainabilityAnalyzers to 2.2.0
@@ -191,7 +191,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.84] - 2026-10-14
 ### Fixed
-- Fixed Serilog package IncludeAssets to include build and buildTransitive, matching repository package policy
+- Fixed Serilog package IncludeAssets to include build and buildTransitive
 ### Changed
 - Dependencies - Updated Microsoft.Sbom.Targets to 4.1.13
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.35.0.4138
@@ -209,7 +209,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.82] - 2026-09-14
 ### Fixed
-- Fixed missing IncludeAssets on PackageReference entries (and renamed xunit.v3.mtp-v2 to xunit.v3.aot.mtp-v2) required by the latest FunFair.BuildCheck rules
+- Fixed missing IncludeAssets on PackageReference entries required by the latest FunFair.BuildCheck
 ### Changed
 - Dependencies - Updated Credfeto.Enumeration to 1.2.154.2267
 - Dependencies - Updated CSharpIsNullAnalyzer to 0.2.19
@@ -284,8 +284,8 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.72] - 2026-06-15
 ### Fixed
-- Removed InternalsVisibleTo from Credfeto.Cache.Proxy.Server and made types public so tests can access them without bypassing visibility
-- Updated call to HealthCheckClient.ExecuteAsync to pass required ILogger parameter added in Credfeto.Docker.HealthCheck.Http.Client 0.0.67.857
+- Removed InternalsVisibleTo from Credfeto.Cache.Proxy.Server and made types public
+- Pass the ILogger now required by HealthCheckClient.ExecuteAsync
 ### Changed
 - Dependencies - Updated Credfeto.Enumeration to 1.2.145.1962
 - Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.127.1265
@@ -301,7 +301,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.70] - 2026-06-11
 ### Added
-- Add X-Server response header middleware that appends the server hostname to every HTTP response (#16)
+- Add X-Server response header middleware that appends the server hostname to every response (#16)
 ### Changed
 - SDK - Updated DotNet SDK to 10.0.301
 
