@@ -13,9 +13,6 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
-- Dependencies - Updated Meziantou.Analyzer to 3.0.343
-- Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.152.1921
-- Dependencies - Updated Credfeto.Docker.HealthCheck.Http.Client to 0.0.95.1507
 ### Deprecated
 ### Removed
 ### Deployment Changes
@@ -23,6 +20,12 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 <!--
 Releases that have at least been deployed to staging, BUT NOT necessarily released to live.  Changes should be moved from [Unreleased] into here as they are merged into the appropriate release branch
 -->
+
+## [0.0.114] - 2026-12-01
+### Changed
+- Dependencies - Updated Meziantou.Analyzer to 3.0.343
+- Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.152.1921
+- Dependencies - Updated Credfeto.Docker.HealthCheck.Http.Client to 0.0.95.1507
 
 ## [0.0.113] - 2026-11-29
 ### Changed
