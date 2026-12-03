@@ -15,6 +15,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Changed
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.38.0.16364
 - Dependencies - Updated Credfeto.Docker.HealthCheck.Http.Client to 0.0.97.1522
+- TBD - to be finalized after review
 ### Deprecated
 ### Removed
 ### Deployment Changes
