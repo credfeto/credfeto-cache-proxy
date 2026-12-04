@@ -16,6 +16,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated Serilog to 4.4.2
 - Dependencies - Updated Serilog.Extensions.Logging to 11.0.1
 - Dependencies - Updated Serilog.Sinks.Console to 6.1.2
+- Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.154.1946
 ### Deprecated
 ### Removed
 ### Deployment Changes
