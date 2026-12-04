@@ -13,6 +13,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
+- Dependencies - Updated Serilog.Extensions.Logging to 11.0.1
 ### Deprecated
 ### Removed
 ### Deployment Changes
