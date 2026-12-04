@@ -15,6 +15,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Changed
 - Dependencies - Updated Serilog to 4.4.2
 - Dependencies - Updated Serilog.Extensions.Logging to 11.0.1
+- Dependencies - Updated Serilog.Sinks.Debug to 3.0.1
 ### Deprecated
 ### Removed
 ### Deployment Changes
