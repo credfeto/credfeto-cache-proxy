@@ -18,6 +18,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated Serilog.Sinks.Console to 6.1.2
 - Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.154.1946
 - Dependencies - Updated Serilog.Sinks.Debug to 3.0.1
+- Dependencies - Updated xunit.analyzers to 2.4.0
 ### Deprecated
 ### Removed
 ### Deployment Changes
