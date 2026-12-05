@@ -12,6 +12,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Security
 ### Added
 ### Fixed
+- Logging:LogLevel default and category overrides now apply to Serilog (no ASP.NET Core Info noise)
 ### Changed
 ### Deprecated
 ### Removed
