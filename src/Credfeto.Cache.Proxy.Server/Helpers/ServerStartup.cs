@@ -141,7 +141,7 @@ public static class ServerStartup
                 )
             )
             .UseSetting(key: WebHostDefaults.SuppressStatusMessagesKey, value: "True")
-            .ConfigureLogging((_, logger) => ConfigureLogging(logger));
+            .ConfigureLogging((context, logger) => ConfigureLogging(logger: logger, settings: context.Configuration));
 
         return builder;
     }
@@ -156,14 +156,15 @@ public static class ServerStartup
         checkId: "CSE007:DisposeObjectsBeforeLosingScope",
         Justification = "Lives for program lifetime"
     )]
-    private static void ConfigureLogging(ILoggingBuilder logger)
+    private static void ConfigureLogging(ILoggingBuilder logger, IConfiguration settings)
     {
-        logger.ClearProviders().AddSerilog(CreateLogger(), dispose: true);
+        logger.ClearProviders().AddSerilog(CreateLogger(settings), dispose: true);
     }
 
-    private static Logger CreateLogger()
+    private static Logger CreateLogger(IConfiguration settings)
     {
         return new LoggerConfiguration()
+            .ApplyConfiguredLevels(settings)
             .Enrich.WithDemystifiedStackTraces()
             .Enrich.FromLogContext()
             .Enrich.WithMachineName()
@@ -233,10 +234,8 @@ public static class ServerStartup
         if (httpsPort != 0 && File.Exists(certFile))
         {
             Console.WriteLine($"Listening on HTTPS port: {httpsPort}");
-            options.Listen(
-                address: IPAddress.Any,
-                port: httpsPort,
-                configure: o => SetHttpsListenOptions(listenOptions: o, certFile: certFile)
+            options.Listen(address: IPAddress.Any, port: httpsPort, configure: o =>
+                SetHttpsListenOptions(listenOptions: o, certFile: certFile)
             );
         }
 
