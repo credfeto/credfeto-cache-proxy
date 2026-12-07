@@ -14,6 +14,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Fixed
 - Logging:LogLevel default and category overrides now apply to Serilog (no ASP.NET Core Info noise)
 ### Changed
+- Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.155.1981
 ### Deprecated
 ### Removed
 ### Deployment Changes
