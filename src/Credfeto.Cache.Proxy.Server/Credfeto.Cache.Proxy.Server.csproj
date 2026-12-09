@@ -85,7 +85,7 @@
     <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" IncludeAssets="compile;runtime" />
     <PackageReference Include="Serilog.Sinks.Debug" Version="3.0.1" IncludeAssets="compile;runtime" />
     <PackageReference Include="Credfeto.Enumeration.Source.Generation.Attributes" Version="1.2.172.2720" IncludeAssets="compile;runtime" />
-    <PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="11.0.1" IncludeAssets="compile;runtime;buildTransitive" />
+    <PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="11.1.0" IncludeAssets="compile;runtime;buildTransitive" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="AsyncFixer" Version="2.1.0" PrivateAssets="All" ExcludeAssets="runtime" />
