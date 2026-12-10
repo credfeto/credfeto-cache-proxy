@@ -16,6 +16,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated Credfeto.Enumeration to 1.2.173.2738
 - Dependencies - Updated Microsoft.VisualStudio.Threading.Analyzers to 18.13.4
 - Dependencies - Updated Credfeto.Docker.HealthCheck.Http.Client to 0.0.99.1591
+- Docker - Pinned runtime-deps base image to 11.0-resolute-chiseled by digest
 ### Deprecated
 ### Removed
 ### Deployment Changes
