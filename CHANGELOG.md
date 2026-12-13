@@ -15,6 +15,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Changed
 - Dependencies - Updated Credfeto.Enumeration to 1.2.175.2775
 - Dependencies - Updated Credfeto.Docker.HealthCheck.Http.Client to 0.0.101.1625
+- Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.158.2043
 ### Deprecated
 ### Removed
 ### Deployment Changes
