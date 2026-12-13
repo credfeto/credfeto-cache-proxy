@@ -15,6 +15,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Changed
 - Dependencies - Updated Credfeto.Docker.HealthCheck.Http.Client to 0.0.102.1629
 - Dependencies - Updated Credfeto.Version.Information.Generator to 1.0.159.2045
+- Dependencies - Updated Roslynator.Analyzers to 5.1.0
 ### Deprecated
 ### Removed
 ### Deployment Changes
