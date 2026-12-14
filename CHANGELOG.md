@@ -10,6 +10,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 
 ## [Unreleased]
 ### Security
+- Docker - move the runtime image to distroless cc-debian13 pinned by digest - #72
 ### Added
 ### Fixed
 ### Changed
