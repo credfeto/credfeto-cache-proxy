@@ -1,4 +1,7 @@
-FROM mcr.microsoft.com/dotnet/runtime-deps:11.0-resolute-chiseled
+FROM gcr.io/distroless/cc-debian13@sha256:d3060f1f46d2e4b2e11b5dfc1244df4402ec9f3e3cc2ecca5eae6bd1ee76890a
+
+# distroless cc ships no ICU libraries
+ENV DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=true
 
 WORKDIR /usr/src/app
 
@@ -6,10 +9,11 @@ WORKDIR /usr/src/app
 COPY Credfeto.Cache.Proxy.Server .
 COPY appsettings.json .
 
+# Keep the uid/gid used by earlier images so the existing /data volume stays writable
+USER 1654:1654
+
 # Fail the image build if the binary cannot start in this runtime base
 RUN ["/usr/src/app/Credfeto.Cache.Proxy.Server", "--self-test"]
-
-CMD ["sh", "-c", "mkdir /data && chmod -R 1654:1654 /data"]
 
 EXPOSE 8080
 ENTRYPOINT [ "/usr/src/app/Credfeto.Cache.Proxy.Server" ]
