@@ -13,7 +13,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
-- Dependencies - Updated Meziantou.Analyzer to 3.0.357
+- Dependencies - Updated Meziantou.Analyzer to 3.0.358
 ### Deprecated
 ### Removed
 ### Deployment Changes
