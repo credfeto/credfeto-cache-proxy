@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Net;
 using System.Net.Http;
@@ -252,7 +252,7 @@ public sealed class ContentDownloaderTests : LoggingTestBase
 
         CacheServerConfig config = CreateConfig();
 
-        // Call twice with .gz path — both should succeed sequentially using the semaphore
+        // Call twice with .gz path - both should succeed sequentially using the semaphore
         Stream result1 = await downloader.ReadUpstreamAsync(
             config: config,
             path: new PathString("/packages/test.nupkg.gz"),
