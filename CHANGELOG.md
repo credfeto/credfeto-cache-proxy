@@ -17,6 +17,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated Roslynator.Analyzers to 5.2.0
 ### Deprecated
 ### Removed
+- Dependencies - Removed obsolete SecurityCodeScan.VS2019 and SourceLink.Create.CommandLine
 ### Deployment Changes
 
 <!--
