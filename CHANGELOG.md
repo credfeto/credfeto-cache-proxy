@@ -13,10 +13,11 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
-- Dependencies - Updated Roslynator.Analyzers to 5.1.1
 - Dependencies - Updated Meziantou.Analyzer to 3.0.367
+- Dependencies - Updated Roslynator.Analyzers to 5.2.0
 ### Deprecated
 ### Removed
+- Dependencies - Removed obsolete SecurityCodeScan.VS2019 and SourceLink.Create.CommandLine
 ### Deployment Changes
 
 <!--
